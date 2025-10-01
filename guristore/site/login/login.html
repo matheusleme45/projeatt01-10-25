@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Guristore</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    
+    <div class="home-background"></div>
+
+    <div class="login-wrapper">
+        <div class="login-container">
+            <img src="/site/img/logo.jpg" alt="Guristore">
+            <h2>Bem-vindo ao <span class="brand-name">Guri Store</span></h2>
+            
+            <form class="login-form" onsubmit="return validarLogin(event)">
+                <div class="input-group">
+                    <label for="username">Usuário</label>
+                    <input type="text" id="username" name="username" placeholder="Digite seu usuário" autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="Digite sua senha" autocomplete="off">
+                </div>
+
+                <button type="submit">Entrar</button>
+                <button type="button" onclick="abrirCadastro()">Cadastrar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="login.js"></script>
+</body>
+</html>
